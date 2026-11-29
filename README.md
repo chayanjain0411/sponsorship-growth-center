@@ -73,7 +73,7 @@ Weighted scores use cash potential (40%), evidential fit (25%), speed to cash (2
 | --- | --- | ---: | ---: | --- | --- |
 | 1. Fund partner renewals | 5 / 4 / 5 / 4 | 4.60 | ₹4.50L | ₹25k / 80h / 18 Jan–12 Feb | Offer right of first refusal to ten past partners or alumni buyers. Reuse existing approvals and creative. |
 | 2. Fund warm introductions | 4 / 5 / 4 / 3 | 4.10 | ₹3.00L | ₹20k / 72h / 25 Jan–19 Feb | Ask for 20 named decision-maker intros. Reward qualified meetings and cluster them geographically. |
-| 3. Fund packaged activations | 3 / 4 / 4 / 3 | 3.45 | ₹1.50L | ₹30k / 50h / 1–26 Feb | Pitch ten fixed packages with dated deposit asks. Protect scope and show a measurement plan. |
+| 3. Fund packaged activations | 3 / 4 / 4 / 3 | 3.45 | ₹1.50L | ₹30k / 50h / 1–26 Feb | Pitch ten fixed packages with dated deposits, including a capped sponsor-funded student concert pass pilot. |
 | 4. Hold sponsor microsite | 2 / 3 / 3 / 4 | 2.75 | ₹0.75L potential | ₹15k / 32h / 8–19 Feb if opened | Invite one alumni cohort to a short offer page. Release the test only if the warm pipeline thins and the joint reserve can cover the cost and effort. |
 | 5. Decline agency title hunt | 3 / 2 / 1 / 1 | 2.05 | ₹1.50L potential | ₹55k / 65h / 25 Jan–5 Feb if opened | Seek five briefs with written buyer terms and no advance retainer. The proposed cost and hours exceed the reserve, and procurements threaten the cutoff. |
 
@@ -93,9 +93,17 @@ The shared reserve is **₹25k and 38h**. Track hours across campaigns, includin
 | --- | --- | --- | --- | --- | --- |
 | Renewals | Spend freeze | 5 Feb or 10 asks, proposal-ready commitments / asks | ≥5/10, open next 15 | 3–4/10, reprice a tier | ≤2/10, shift hours to warm |
 | Warm | Buyer introduction stalls | 12 Feb or 20 asks, held buyer meetings / asks | ≥8/20, add 15 asks | 4–7/20, change referrers | ≤3/20, cap the channel |
-| Packs | Interest without deposit dates | 19 Feb or 10 pitches, dated commitments / pitches | ≥4/10, release slots | 2–3/10, simplify rights and terms | ≤1/10, freeze custom work |
+| Packs | Late deposits or loss of paid ticket sales | 19 Feb or 10 pitches, dated commitments / pitches | ≥4/10, release package slots within capacity. Passes also require the cash condition below. | 2–3/10, simplify rights and terms | ≤1/10, freeze custom work |
 | Microsite | Low volume or low fit | 19 Feb or 100 visits, qualified forms / visits | ≥6/100, open one cohort if resourced | 3–5/100, rewrite offer and form | ≤2/100, keep on hold |
 | Agency | Cost and slow approvals | 5 Feb or 5 briefs, buyer meetings with written terms / briefs | ≥3/5, seek new budget approval for one mandate | 1–2/5, renegotiate fee | 0/5, close the channel |
+
+### Sponsor-funded student concert passes
+
+As one option in the ten package pitches, offer a youth-oriented food and beverage, personal care, or consumer brand a capped allocation of free passes for verified students from any college. The sponsor buys fixed visibility and aggregate reporting on passes claimed and students checked in. Include sampling only where the venue allows it. UChicago runs a limited, donor-funded student concert ticket program, and UConn markets student-event activations to corporate sponsors. Local willingness to pay is part of the test. [UChicago Sponsor-a-Student](https://chicagopresents.uchicago.edu/sponsor-student-program) · [UConn student-event sponsorship](https://subog.uconn.edu/work-with-subog/)
+
+Offer one pass per verified college ID, with a venue-approved allocation and a waitlist. Show the pass package and a standard package so the buyer's price difference estimates the extra sponsorship attributable to the passes. Release passes only when the extra sponsor cash has cleared by **5 March** and exceeds the expected lost net ticket contribution plus incremental delivery cost. Count likely paid sales displaced by conversion or capacity once. Use checked-in students for sponsor reporting and validate the paid-sales and staffing assumptions before committing inventory.
+
+**Illustrative economics.** A 200-pass allocation could displace 75 paid seats at ₹400 of net contribution per seat. With ₹12,000 in added delivery cost, the break-even extra cash is **75 × ₹400 + ₹12,000 = ₹42,000**. A ₹50,000 extra sponsor deposit would yield **₹8,000** of additional net festival cash. If the sponsor offers only ₹42,000 or less, or funds have not cleared by 5 March, use the standard package. These inputs are assumptions. Any proceeds are recorded once against Packaged Activations when received. The pilot carries no separate forecast contribution.
 
 ## Metric and source methodology
 
