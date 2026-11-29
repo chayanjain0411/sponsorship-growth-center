@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#112337">
+  <meta name="description" content="Sponsorship pipeline and cash operations for CampusFest.">
+  <title>Sponsorship Growth Center</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" type="module"></script>
+</head>
+<body>
+  <nav class="sidebar" aria-label="Workspace">
+    <a class="identity" href="/" aria-label="Growth Center home">
+      <span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>Growth Center<small>CampusFest</small></span>
+    </a>
+    <div class="side-label">Workspace</div>
+    <div id="nav"></div>
+    <div class="side-footer">
+      <span class="avatar">CJ</span><span>Chayan Jain<small>Growth APM assignment</small></span>
+    </div>
+  </nav>
+  <div class="main-shell">
+    <header class="topbar">
+      <div class="crumb">Sponsorship <span>/</span> <strong id="crumb">Overview</strong></div>
+      <div class="filters">
+        <label class="filter">Dataset
+          <select id="mode"><option value="demo">Simulated operations</option><option value="historical">Historical workbook</option></select>
+        </label>
+        <label class="filter">Date in IST <input type="date" id="as-of" aria-label="Snapshot date in IST"></label>
+        <label class="filter">Campaign <select id="campaign" aria-label="Campaign"><option value="all">All campaigns</option></select></label>
+      </div>
+    </header>
+    <div class="workspace">
+      <main id="main" aria-busy="true"><p class="status">Loading sponsorship data…</p></main>
+      <aside class="copilot" aria-label="Growth Copilot">
+        <header class="copilot-header">
+          <span class="copilot-icon" aria-hidden="true">✦</span>
+          <div><h2>Growth Copilot</h2><p id="copilot-source">Connecting to workspace</p></div>
+        </header>
+        <div id="copilot-scope"></div>
+        <div id="messages" role="log" aria-label="Copilot conversation" aria-live="polite"></div>
+        <div id="suggestions"></div>
+        <form id="chat-form">
+          <label class="sr-only" for="question">Ask the copilot</label>
+          <div class="composer"><textarea id="question" rows="2" maxlength="1800" placeholder="Ask about a campaign or receipt…"></textarea>
+          <button type="submit" id="send" aria-label="Send question">Send</button></div>
+          <p class="composer-help">Uses the current date and campaign filters.</p>
+        </form>
+      </aside>
+    </div>
+  </div>
+  <dialog id="editor"><form id="edit-form" method="dialog"></form></dialog>
+  <dialog id="detail"><section id="detail-content"></section></dialog>
+  <div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>
